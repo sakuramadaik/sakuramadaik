@@ -1,16 +1,29 @@
-## Hi there 👋
+# About Me
 
-<!--
-**sakuramadaik/sakuramadaik** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software Engineer based in Japan.
 
-Here are some ideas to get you started:
+金融系Webシステムの開発・運用に従事しています。
+データベースやコンピュータシステムの内部構造に
+関心があります。
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Technical Interests
+
+- Database Internals
+- Operating Systems
+- Compilers
+- Computer Architecture
+- Computer Science
+
+## Projects
+
+| Project | Description | Status |
+|---|---|---|
+| mini-db | 自作データベース | In Progress |
+| mini-os | 自作OS | Planned |
+| mini-compiler | 自作コンパイラ | Planned |
+
+## Certifications
+
+- 応用情報技術者
+- Oracle Silver
+- Java Silver
